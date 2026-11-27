@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOOD TIME - عالم الطعام</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF8EE;
+    font-family: 'Cairo', sans-serif;
+    color: #333;
+}
+
+header {
+    background-color: #7B2D26;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #FFD166;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background-color: #F9DFC0;
+}
+
+.hero h2 {
+    color: #7B2D26;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #B94732;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+.about {
+    text-align: center;
+    padding: 50px 10%;
+    line-height: 2;
+}
+
+.about h2 {
+    color: #7B2D26;
+    margin-bottom: 15px;
+}
+
+.recipes {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #FFF1DF;
+}
+
+.recipes h2 {
+    color: #7B2D26;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000018;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #A83B2B;
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 15px;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.card button {
+    background-color: #B94732;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-family: 'Cairo', sans-serif;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact h2 {
+    color: #7B2D26;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #7B2D26;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #FFD166;
+    font-size: 23px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>🍽️ FOOD TIME</h1>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#recipes">الوصفات</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <h2>مرحباً بكم في عالم الطعام!</h2>
+
+    <p>
+        اكتشفوا أشهى الأطباق وألذ الوصفات،
+        وتعلموا تحضير أكلاتكم المفضلة.
+    </p>
+
+    <a href="#recipes" class="btn">اكتشف الوصفات</a>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>من نحن؟</h2>
+
+    <p>
+        FOOD TIME هو موقع يهتم بعالم الطعام والطبخ،
+        ويقدم مجموعة من الوصفات الشهية والسهلة.
+        نهدف إلى تعريف الزوار بأكلات متنوعة
+        ومساعدتهم على تعلم طرق تحضيرها.
+        فالطعام جزء جميل من حياتنا اليومية.
+    </p>
+
+    <br>
+
+    <h2>نبذة عن صاحبة الموقع</h2>
+
+    <p>
+        أنا رؤيا الخطاطبة، صاحبة فكرة موقع FOOD TIME.
+        أحب التعرف إلى عالم الطعام واكتشاف الأكلات
+        الجديدة والوصفات المتنوعة.
+        أنشأت هذا الموقع لأشارك الآخرين بعض الوصفات
+        الشهية، ولأجعل تعلم الطبخ أمراً ممتعاً وسهلاً.
+        أتمنى أن ينال الموقع إعجابكم وأن تستمتعوا
+        بتجربة وصفاتنا.
+    </p>
+
+</section>
+
+
+<!-- RECIPES -->
+
+<section class="recipes" id="recipes">
+
+    <h2>🍴 وصفاتنا الشهية</h2>
+
+    <div class="container">
+
+
+    <!-- PIZZA -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="بيتزا">
+
+        <h3>🍕 البيتزا</h3>
+
+        <p>
+            المكونات: عجينة، جبن، صلصة طماطم،
+            زيتون وفلفل.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: افردي العجينة، ثم أضيفي الصلصة والجبن والخضروات، واخبزيها حتى تنضج.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- BURGER -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="برغر">
+
+        <h3>🍔 البرغر</h3>
+
+        <p>
+            المكونات: خبز، لحم، خس، طماطم
+            وجبن.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اطهي اللحم جيداً، ثم ضعيه داخل الخبز مع الجبن والخس والطماطم.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- CAKE -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="كيك">
+
+        <h3>🎂 كعكة الشوكولاتة</h3>
+
+        <p>
+            المكونات: طحين، سكر، بيض،
+            حليب وكاكاو.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اخلطي المكونات، وضعي الخليط في قالب، ثم اخبزيه حتى ينضج.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- PASTA -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600" alt="معكرونة">
+
+        <h3>🍝 المعكرونة</h3>
+
+        <p>
+            المكونات: معكرونة، صلصة طماطم،
+            جبن وملح.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اسلقي المعكرونة، ثم أضيفي صلصة الطماطم والجبن واخلطيها جيداً.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- PANCAKES -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600" alt="بان كيك">
+
+        <h3>🥞 البان كيك</h3>
+
+        <p>
+            المكونات: طحين، حليب، بيض،
+            سكر وفانيليا.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اخلطي المكونات، ثم ضعي كمية صغيرة في مقلاة حتى تتحمر من الجهتين.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- SHAWARMA -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600" alt="شاورما">
+
+        <h3>🌯 الشاورما</h3>
+
+        <p>
+            المكونات: دجاج، خبز، ثوم،
+            مخلل وبهارات.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اطهي الدجاج مع البهارات جيداً، ثم ضعيه في الخبز مع الثوم والمخلل.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- KABSA -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600" alt="كبسة">
+
+        <h3>🍚 الكبسة</h3>
+
+        <p>
+            المكونات: أرز، دجاج، طماطم
+            وبهارات الكبسة.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اطهي الدجاج مع البهارات والطماطم، ثم أضيفي الأرز والمرق واتركيه حتى ينضج.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+
+    <!-- WAFFLE -->
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=600" alt="وافل">
+
+        <h3>🧇 الوافل</h3>
+
+        <p>
+            المكونات: طحين، حليب، بيض،
+            سكر وفانيليا.
+        </p>
+
+        <button onclick="alert('طريقة التحضير: اخلطي المكونات، ثم ضعي الخليط في آلة الوافل حتى يصبح ذهبياً.')">
+            طريقة التحضير
+        </button>
+
+    </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>تواصل معنا</h2>
+
+    <p>
+        شكراً لزيارتكم موقع FOOD TIME،
+        نتمنى أن تستمتعوا بوصفاتنا!
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>FOOD TIME 🍽️</h3>
+
+    <p>عالم من النكهات والوصفات الشهية.</p>
+
+    <p>تصميم وإعداد: رؤيا الخطاطبة</p>
+
+    <p>© 2026 جميع الحقوق محفوظة</p>
+
+</footer>
+
+</body>
+</html>
